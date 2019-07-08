@@ -1,6 +1,6 @@
 Advantage of RPA :-
 
-Codeless 
+1. Codeless 
 2. Lower Cost
 3. Accuracy & Quality 
 4. Consistency  
@@ -11,4 +11,43 @@ Codeless
 9.Reconciliation from Multiple Systems  
 10.Versatility
 11.Better IT Support and Management 
+
+Disadvantages:-
+Initial Stage setup
+Lack of Skilled resources
+Maintenance Cost
+Not suitable for dynamically changing tasks
+100% Process automation is impractical
+
+RPA conception used in Financial Sector:-
+
+Banking:
+Report Generation
+Approval Process for Mortgages
+Fixed Asset Amortization
+Foreign Exchange and Bad debt write-offs
+New account (multiple) entry
+Journal entry
+
+Insurance:
+Part of Underwriting Services and policy issuance
+Electronic filing of policy documents
+Premiums comparison
+Update customer data
+Update data for new products
+Recoveries and Payments Comparison
+
+Capital Markets
+Reconciliation activities
+Checking customer records across various systems
+Customer on-boarding process
+Upstream and downstream data comparison
+
+Robotics Process Automation and its implementation challenges
+
+The challenges can range from Business (e.g. to provide clear business process steps), to IT (e.g. to provide correct and reliable IT infrastructure with right setup of security policies), to SDLC (to follow correct development methodology and quality standards). 
+Minimum wait time. 
+Addressing missed requirements (business steps and rules) as well as ‘current business process optimization’ while moving to robotics. 
+Testing the solution may also account new set of challenges. 
+Focus of testing should not derail from testing the robotics solution to testing the underlying applications.
 
